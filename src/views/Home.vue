@@ -357,7 +357,7 @@ const techs = [
           </a>
         </div>
         <div class="mt-2">
-          <h3 class="font-bold text-[15px] leading-tight mb-1">Tazaka Profil</h3>
+          <h3 class="font-bold text-[15px] leading-tight mb-1">Tazaka Company Profile</h3>
           <p class="text-slate-500 text-[11px] leading-relaxed line-clamp-2">
             Company profile & landing page interaktif modern.
           </p>
